@@ -1,6 +1,6 @@
 ---
 title: 花桥新房的"备案价"和"成交价"差在哪？怎么自己查
-seo_title: 新房备案价怎么查？和成交价的区别
+seo_title: 花桥新房备案价怎么查？和成交价的区别
 slug: huaqiao-filing-price
 cluster: price
 core: 花桥新房备案价

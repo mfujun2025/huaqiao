@@ -1,6 +1,6 @@
 ---
 title: 车位要不要买？买还是租的一笔账
-seo_title: 车位要不要买？买与租的成本对比算法
+seo_title: 花桥车位要不要买？买与租的成本对比算法
 slug: huaqiao-parking-space
 cluster: hold
 core: 花桥车位

@@ -1,6 +1,6 @@
 ---
 title: 买房定金能不能退？签之前必须落纸的八条
-seo_title: 买房定金能不能退？签约前必须落纸的条款
+seo_title: 花桥买房定金能不能退？签约前必须落纸的条款
 slug: huaqiao-contract-deposit
 cluster: process
 core: 花桥买房定金
